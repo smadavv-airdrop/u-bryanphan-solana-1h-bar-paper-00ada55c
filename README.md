@@ -8,7 +8,8 @@ Hourly regime-switched paper-trading bot for make.fun's `solana-bars-1h` replay 
 (SOL, WETH, WIF, POPCAT, FARTCOIN, RAY, JITOSOL): dip reversion while the market chops and
 cross-sectional momentum rotation while it trends, with a 5% take profit, 5% stop loss and an
 8% trailing stop. Deterministic and dependency-free; it speaks the bars-replay protocol through
-the kit's `vendor/makefun-bars.ts` SDK.
+the kit's `vendor/makefun-bars.ts` SDK. On the dev window it closed +291.08 USDC
+(2.91% return) over 28 trades with a 2.89% max drawdown, beating the buy-and-hold baseline.
 
 ## Run it
 

@@ -5,7 +5,7 @@
 //
 // 1. Dip reversion (risk-off default). Each symbol carries a z-score: how far the
 //    latest close sits from its 24-bar mean, scaled by the stdev of hourly
-//    returns. A symbol stretched below its mean (z <= Z_THR) that has stopped
+//    returns. A symbol stretched below its mean (z <= -2.6) that has stopped
 //    falling (the last bar closed up) is bought at the next open with 25% of
 //    equity, up to four open positions. It leaves on a +5% take profit, a -5%
 //    stop loss, or a z-score back at +1. A sold symbol cools down for four bars
